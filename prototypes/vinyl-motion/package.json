@@ -1,0 +1,1 @@
+{"name":"vinyl-motion","version":"1.0.0","private":true,"scripts":{"studio":"remotion studio src/index.jsx","render":"remotion render src/index.jsx VinylMotion --codec=h264 --pixel-format=yuv420p"},"dependencies":{"@remotion/cli":"4.0.548","remotion":"4.0.548","react":"19.1.0","react-dom":"19.1.0"}}
